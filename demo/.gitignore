@@ -28,7 +28,7 @@ out/
 .DS_Store
 **/**/.DS_Store
 
-### NetBeans ###
+### NetBeans ##
 /nbproject/private/
 /nbbuild/
 /dist/
